@@ -151,3 +151,41 @@ div.quote {
 }
 
 /* Next Section */
+
+.cta.section {
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cta-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #3882F6;
+    height: 100px;
+    width: 1000px;
+    border-radius: 16px;
+}
+
+.text .important {
+    color: white;
+    font-weight: bold;
+    font-size: large;
+    margin-bottom: 4px;
+}
+
+.text .smaller {
+    color: rgb(236, 236, 236);
+    font-size: small;
+}
+
+.cta-button {
+    padding: 8px 24px;
+    background-color: #3882F6;
+    border: 1;
+    border-color: white;
+    color: white;
+    border-radius: 8px;
+}
